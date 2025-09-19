@@ -1,0 +1,101 @@
+.background {
+    background-image: url(background.jpg);        
+    background-size: cover;
+    background-position: center; 
+    background-repeat: no-repeat;  
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-group input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 20px;
+}
+.form-group input::placeholder {
+    color: white;
+    font-weight: bold;
+}
+.form-group i {
+    font-size: 25px;
+    justify-content: center;
+    align-Items: center;
+    display: flex;
+    width: 50px;
+    color: whitesmoke;
+}
+
+.login-section div {
+    display: flex;
+    background-Color: rgba(0,0,0,0.5);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 25px;
+    height: 50px;
+}
+
+.login-container {
+  border-radius: 10px;
+  width: 100%;
+  max-width: 500px;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  background: transparent;
+  backdrop-filter: blur(3px);
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.2);
+  padding: 30px;
+  gap: 30px;
+}
+
+@media (max-width: 768px) {
+  .login-container {
+    height: auto;
+    padding: 20px;
+    gap: 20px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .login-container {
+    height: auto;
+    max-width: 90%;   
+    padding: 15px;
+    gap: 15px;
+  }
+}
+
+.login-title {
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  color: white;
+}
+
+.login-form {
+  gap: 75px;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.error {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(20, 20, 20);
+    font-weight: bold;
+}

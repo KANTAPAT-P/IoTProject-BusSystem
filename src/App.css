@@ -4,11 +4,19 @@ body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   background: #f9fafb;
   color: #333;
+  align-items: center;
+  justify-content: center;
+  display: flex;
 }
 
 .app {
-  text-align: center;
+  display: flex;
+  align-items: center;
   padding: 20px;
+  flex-direction: column;
+  /* border-color: #111;
+  border-radius: 5px;
+  border-style: solid; */
 }
 
 h1 {
