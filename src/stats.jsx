@@ -28,7 +28,7 @@ function LogoutButton() {
         navigate("/login")
     }
 
-    return <button onClick={handleLogout}>Logout</button>
+    return <button onClick={handleLogout} className="logout-button">Logout</button>
 }
 
 function Stats() {

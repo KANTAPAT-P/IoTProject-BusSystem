@@ -1,4 +1,10 @@
 /* src/App.css */
+.m-plus-rounded-1c-regular {
+  font-family: "M PLUS Rounded 1c", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
 body {
   margin: 0;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
@@ -7,6 +13,13 @@ body {
   align-items: center;
   justify-content: center;
   display: flex;
+  background-image: url(background2.jpg);
+  background-size: cover;
+  background-position: center; 
+  background-repeat: no-repeat; 
+  font-family: "M PLUS Rounded 1c", sans-serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .app {
@@ -90,4 +103,8 @@ h1 {
   font-size: 1rem;
   font-weight: 500;
   color: #444;
+}
+
+.logout-button {
+  background-color: rgba(255, 127, 191, 1);
 }

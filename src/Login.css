@@ -1,13 +1,13 @@
-.background {
-    background-image: url(background.jpg);        
+.background {      
     background-size: cover;
     background-position: center; 
     background-repeat: no-repeat;  
     width: 100vw;
-    height: 100vh;
+    height: 80vh;
     display: flex;
     justify-content: center;
     align-items: center;
+    
 }
 
 .form-group input {
@@ -20,7 +20,9 @@
 }
 .form-group input::placeholder {
     color: white;
-    font-weight: bold;
+    font-family: "M PLUS Rounded 1c", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }
 .form-group i {
     font-size: 25px;
@@ -28,12 +30,12 @@
     align-Items: center;
     display: flex;
     width: 50px;
-    color: whitesmoke;
+    color: rgb(255, 244, 249);
 }
 
 .login-section div {
     display: flex;
-    background-Color: rgba(0,0,0,0.5);
+    background-Color: rgba(255,198,226,1);
     border: 2px solid rgba(255, 255, 255, 0.2);
     border-radius: 25px;
     height: 50px;
@@ -46,7 +48,7 @@
   height: 450px;
   display: flex;
   flex-direction: column;
-  background: transparent;
+  background: rgb(255, 244, 249);
   backdrop-filter: blur(3px);
   border: 2px solid rgba(255, 255, 255, 0.25);
   box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.2);
@@ -56,16 +58,16 @@
 
 @media (max-width: 768px) {
   .login-container {
-    height: auto;
     padding: 20px;
     gap: 20px;
   }
+  .groupname  {
+    font-size: 20px;
+  }
 }
-
 
 @media (max-width: 480px) {
   .login-container {
-    height: auto;
     max-width: 90%;   
     padding: 15px;
     gap: 15px;
@@ -77,7 +79,7 @@
   align-items: center;
   justify-content: center;
   display: flex;
-  color: white;
+  color: rgba(0, 0, 0, 0.9);
 }
 
 .login-form {
@@ -98,4 +100,37 @@
     justify-content: center;
     color: rgb(20, 20, 20);
     font-weight: bold;
+}
+
+.header {
+  background-color: transparent ;
+  height: 20vh;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+}
+
+.groupname {
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 20px 20px 20px 20px;
+  color: black;
+  font-weight: normal;
+  font-size: 25px;
+  height: 60%;
+  width: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.2);  
+}
+
+@media (max-width: 768px) {
+  .groupname {
+    font-size: 20px;
+    width: 350px;
+  }
+}
+
+.login-button{
+  background-color: rgba(255, 127, 191, 1);
 }

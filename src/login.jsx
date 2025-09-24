@@ -51,46 +51,57 @@ const Login = () => {
   }, [userLoggedIn, navigate]);
 
   return (
-    <div className="background">
-      <div className="login-container">
-        <h2 className="login-title">Login</h2>
-        <form onSubmit={onSubmit} className="login-form">
-          <div className="login-section">
-            <div className="form-group">
-              <input
-                type="email"
-                id="email"
-                className="form-input"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                
-                placeholder="Email"
-              />
-              <i className="bx bx-envelope-open"></i>
-            </div>
+    <div>
+      <div className="header">
+        <div className="groupname">
+        Smart Cargo Station
+        </div>
+      </div>
+      <div className="background">
 
-            <div className="form-group">
-              <input
-                type="password"
-                id="password"
-                className="form-input"
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
-                
-                placeholder="Password"
-              />
-              <i className="bx bx-lock"></i>
+        <div className="login-container">
+
+          <h2 className="login-title">Login</h2>
+          
+          <form onSubmit={onSubmit} className="login-form">
+            <div className="login-section">
+              <div className="form-group">
+                <input
+                  type="email"
+                  id="email"
+                  className="form-input"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+
+                  placeholder="Email"
+                />
+                <i className="bx bx-envelope-open"></i>
+              </div>
+
+              <div className="form-group">
+                <input
+                  type="password"
+                  id="password"
+                  className="form-input"
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
+
+                  placeholder="Password"
+                />
+                <i className="bx bx-lock"></i>
+              </div>
             </div>
-          </div>
-          <div className="login-section" style={{gap:"10px"}}>
-            <button type="submit" className="login-button" disabled={isSigningIn}>
-              {isSigningIn ? "Waiting..." : "Login"}
-            </button>
-            {errorMessage && <p className="error">{errorMessage}</p>}
-          </div>
-        </form>
+            <div className="login-section" style={{ gap: "10px" }}>
+              <button type="submit" className="login-button" disabled={isSigningIn}>
+                {isSigningIn ? "Waiting..." : "Login"}
+              </button>
+              {errorMessage && <p className="error">{errorMessage}</p>}
+            </div>
+          </form>
+        </div>
       </div>
     </div>
+
   );
 };
 
